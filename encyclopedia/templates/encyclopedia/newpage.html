@@ -1,0 +1,16 @@
+
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    {{title}}
+{% endblock %}
+
+{% block body %}    
+    <form action = "{% url 'wiki:NewPage'%}" method ="post">
+        <h6></h6>  
+        {% csrf_token %}
+        {{form}}
+        <input type = "submit">
+    </form>
+    
+{% endblock %}

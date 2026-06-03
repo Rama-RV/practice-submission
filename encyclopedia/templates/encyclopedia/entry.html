@@ -1,0 +1,17 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    {% if entry %}
+        {{ TITLE }}    
+    {% endif%}
+{% endblock %}
+
+{% block body %}
+    {% if entry %}
+        <h6></h6>
+         <!--safe filter to allow an HTML to be outputted-->       
+        {{ entry|safe}}>
+        <!-- link edit the entry-->
+        <a href="edit/{{TITLE}}"> Edit This page </a>        
+    {% endif %}    
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+   
+{% endblock %}
+
+{% block body %}    
+    <ul>
+        <h6></h6>
+        <!--Loops through and displays a clickabele list -->
+        {% for entry in entries %}
+        
+        <li>            
+            <a href="wiki/{{entry}}">{{entry}}</a>
+        </li>
+
+        {% endfor %}
+    </ul>
+{% endblock %}
